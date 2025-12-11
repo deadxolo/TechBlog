@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Blog - Learn Web Development</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Navigation Bar (Medium Style) -->
+    <nav class="top-navbar">
+        <div class="logo">
+            <span class="logo-text">Tech Blog</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#technologies">Technologies</a></li>
+            <li><a href="#tricks">Tricks & Tips</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <i class="fas fa-search"></i>
+        </div>
+        <a href="pages/admin.html" class="admin-btn">
+            <i class="fas fa-user-shield"></i>
+            <span>Admin</span>
+        </a>
+    </nav>
+
+    <!-- Main Content (Centered, No Sidebars) -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1 class="animate-fade-in">Stay curious.</h1>
+                <p class="animate-fade-in-delay">Discover stories, thinking, and expertise from writers on web development, programming, and technology.</p>
+                <div class="hero-buttons animate-fade-in-delay-2">
+                    <a href="#technologies" class="btn btn-primary">Start reading</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Section -->
+        <section class="trending-section-home">
+            <div class="trending-header">
+                <i class="fas fa-fire"></i>
+                <h2>Trending on Tech Blog</h2>
+            </div>
+            <div class="trending-grid">
+                <div class="trending-item">
+                    <div class="trending-number">01</div>
+                    <div class="trending-content">
+                        <div class="trending-author">
+                            <span>AR Tech</span>
+                        </div>
+                        <h3 class="trending-title">Understanding Modern JavaScript: A Complete Guide</h3>
+                        <div class="trending-meta">Dec 10 · 8 min read</div>
+                    </div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-number">02</div>
+                    <div class="trending-content">
+                        <div class="trending-author">
+                            <span>Tech Blog</span>
+                        </div>
+                        <h3 class="trending-title">React Hooks: Everything You Need to Know</h3>
+                        <div class="trending-meta">Dec 9 · 12 min read</div>
+                    </div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-number">03</div>
+                    <div class="trending-content">
+                        <div class="trending-author">
+                            <span>AR Tech</span>
+                        </div>
+                        <h3 class="trending-title">Building RESTful APIs with Node.js and Express</h3>
+                        <div class="trending-meta">Dec 8 · 10 min read</div>
+                    </div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-number">04</div>
+                    <div class="trending-content">
+                        <div class="trending-author">
+                            <span>Tech Blog</span>
+                        </div>
+                        <h3 class="trending-title">MongoDB Schema Design Patterns for Beginners</h3>
+                        <div class="trending-meta">Dec 7 · 9 min read</div>
+                    </div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-number">05</div>
+                    <div class="trending-content">
+                        <div class="trending-author">
+                            <span>AR Tech</span>
+                        </div>
+                        <h3 class="trending-title">CSS Grid vs Flexbox: When to Use Which?</h3>
+                        <div class="trending-meta">Dec 6 · 7 min read</div>
+                    </div>
+                </div>
+                <div class="trending-item">
+                    <div class="trending-number">06</div>
+                    <div class="trending-content">
+                        <div class="trending-author">
+                            <span>Tech Blog</span>
+                        </div>
+                        <h3 class="trending-title">TypeScript Best Practices for Large Applications</h3>
+                        <div class="trending-meta">Dec 5 · 11 min read</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Articles Section -->
+        <section id="articles" class="articles-section">
+            <div class="articles-grid">
+                <!-- Article 1 -->
+                <article class="article-card">
+                    <div class="article-content">
+                        <div class="article-author">
+                            <div class="author-info">
+                                <span class="author-name">AR Tech</span>
+                                <span class="article-date">Dec 10, 2024</span>
+                            </div>
+                        </div>
+                        <h2 class="article-title">Understanding JavaScript Operators: A Deep Dive</h2>
+                        <p class="article-excerpt">Explore the complete guide to JavaScript operators, from arithmetic to logical, and learn how to use them effectively in your code.</p>
+                        <div class="article-footer">
+                            <div class="article-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Programming</span>
+                            </div>
+                            <div class="article-meta">
+                                <span class="reading-time">
+                                    <i class="far fa-clock"></i> 8 min read
+                                </span>
+                                <button class="bookmark-btn">
+                                    <i class="far fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="article-image">
+                        <div style="width: 100%; height: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 4px;"></div>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card">
+                    <div class="article-content">
+                        <div class="article-author">
+                            <div class="author-info">
+                                <span class="author-name">Tech Blog</span>
+                                <span class="article-date">Dec 9, 2024</span>
+                            </div>
+                        </div>
+                        <h2 class="article-title">React Hooks: Building Modern Components</h2>
+                        <p class="article-excerpt">Master React Hooks including useState, useEffect, and custom hooks. Learn best practices and common patterns for building scalable applications.</p>
+                        <div class="article-footer">
+                            <div class="article-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Frontend</span>
+                            </div>
+                            <div class="article-meta">
+                                <span class="reading-time">
+                                    <i class="far fa-clock"></i> 12 min read
+                                </span>
+                                <button class="bookmark-btn">
+                                    <i class="far fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="article-image">
+                        <div style="width: 100%; height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 4px;"></div>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card">
+                    <div class="article-content">
+                        <div class="article-author">
+                            <div class="author-info">
+                                <span class="author-name">AR Tech</span>
+                                <span class="article-date">Dec 8, 2024</span>
+                            </div>
+                        </div>
+                        <h2 class="article-title">Building REST APIs with Express.js</h2>
+                        <p class="article-excerpt">A comprehensive guide to building production-ready REST APIs using Node.js and Express.js with authentication and best practices.</p>
+                        <div class="article-footer">
+                            <div class="article-tags">
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Backend</span>
+                            </div>
+                            <div class="article-meta">
+                                <span class="reading-time">
+                                    <i class="far fa-clock"></i> 10 min read
+                                </span>
+                                <button class="bookmark-btn">
+                                    <i class="far fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="article-image">
+                        <div style="width: 100%; height: 200px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 4px;"></div>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="article-card">
+                    <div class="article-content">
+                        <div class="article-author">
+                            <div class="author-info">
+                                <span class="author-name">Tech Blog</span>
+                                <span class="article-date">Dec 7, 2024</span>
+                            </div>
+                        </div>
+                        <h2 class="article-title">MongoDB Schema Design Patterns</h2>
+                        <p class="article-excerpt">Learn essential MongoDB schema design patterns for building efficient and scalable NoSQL databases for modern applications.</p>
+                        <div class="article-footer">
+                            <div class="article-tags">
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Database</span>
+                            </div>
+                            <div class="article-meta">
+                                <span class="reading-time">
+                                    <i class="far fa-clock"></i> 9 min read
+                                </span>
+                                <button class="bookmark-btn">
+                                    <i class="far fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="article-image">
+                        <div style="width: 100%; height: 200px; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); border-radius: 4px;"></div>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="article-card">
+                    <div class="article-content">
+                        <div class="article-author">
+                            <div class="author-info">
+                                <span class="author-name">AR Tech</span>
+                                <span class="article-date">Dec 6, 2024</span>
+                            </div>
+                        </div>
+                        <h2 class="article-title">CSS Grid vs Flexbox: A Complete Comparison</h2>
+                        <p class="article-excerpt">Understand the differences between CSS Grid and Flexbox, when to use each, and how to combine them for powerful layouts.</p>
+                        <div class="article-footer">
+                            <div class="article-tags">
+                                <span class="tag">CSS</span>
+                                <span class="tag">Layout</span>
+                            </div>
+                            <div class="article-meta">
+                                <span class="reading-time">
+                                    <i class="far fa-clock"></i> 7 min read
+                                </span>
+                                <button class="bookmark-btn">
+                                    <i class="far fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="article-image">
+                        <div style="width: 100%; height: 200px; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 4px;"></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Technologies Section -->
+        <section id="technologies">
+            <div class="section-header">
+                <h2 class="section-title">Technologies We Cover</h2>
+                <p class="section-subtitle">Deep dive into the most popular web development technologies with comprehensive tutorials and guides.</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-js" style="color: #F7DF1E;"></i>
+                    </div>
+                    <h3 class="tech-name">JavaScript</h3>
+                    <p class="tech-description">Master modern JavaScript from fundamentals to advanced concepts including ES6+, async/await, and more.</p>
+                    <a href="pages/javascript.html" class="tech-link">
+                        Learn JavaScript <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-react" style="color: #61DAFB;"></i>
+                    </div>
+                    <h3 class="tech-name">React</h3>
+                    <p class="tech-description">Build powerful user interfaces with React. Learn hooks, state management, and modern patterns.</p>
+                    <a href="pages/reactjs.html" class="tech-link">
+                        Learn React <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-node-js" style="color: #68A063;"></i>
+                    </div>
+                    <h3 class="tech-name">Node.js</h3>
+                    <p class="tech-description">Create scalable server-side applications with Node.js and learn backend development best practices.</p>
+                    <a href="pages/nodejs.html" class="tech-link">
+                        Learn Node.js <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-database" style="color: #4DB33D;"></i>
+                    </div>
+                    <h3 class="tech-name">MongoDB</h3>
+                    <p class="tech-description">Master NoSQL databases with MongoDB. Learn schema design, queries, and aggregation pipelines.</p>
+                    <a href="pages/mongodb.html" class="tech-link">
+                        Learn MongoDB <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-html5" style="color: #E34C26;"></i>
+                    </div>
+                    <h3 class="tech-name">HTML5</h3>
+                    <p class="tech-description">Learn semantic HTML5, accessibility best practices, and modern web standards.</p>
+                    <a href="pages/html.html" class="tech-link">
+                        Learn HTML5 <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-css3-alt" style="color: #264DE4;"></i>
+                    </div>
+                    <h3 class="tech-name">CSS3</h3>
+                    <p class="tech-description">Master modern CSS including Grid, Flexbox, animations, and responsive design techniques.</p>
+                    <a href="pages/css.html" class="tech-link">
+                        Learn CSS3 <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tricks & Tips Section -->
+        <section id="tricks">
+            <div class="section-header">
+                <h2 class="section-title">Tricks & Tips</h2>
+                <p class="section-subtitle">Quick tips, shortcuts, and best practices to boost your productivity and coding skills.</p>
+            </div>
+            <div class="tricks-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; max-width: 1200px; margin: 0 auto;">
+                <!-- Trick Card 1 -->
+                <div class="trick-card" style="background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 8px; padding: 24px; transition: all 0.2s ease;">
+                    <div style="width: 48px; height: 48px; background: #FFF9E6; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <i class="fas fa-lightbulb" style="font-size: 24px; color: #D4A955;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 600; color: var(--text-primary); margin-bottom: 12px;">Console Debugging Tricks</h3>
+                    <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">Master console.table(), console.time(), and other debugging methods to speed up your development workflow.</p>
+                    <div style="display: flex; align-items: center; gap: 8px; color: var(--text-tertiary); font-size: 13px;">
+                        <i class="far fa-clock"></i>
+                        <span>3 min read</span>
+                    </div>
+                </div>
+
+                <!-- Trick Card 2 -->
+                <div class="trick-card" style="background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 8px; padding: 24px; transition: all 0.2s ease;">
+                    <div style="width: 48px; height: 48px; background: #E6F7FF; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <i class="fas fa-rocket" style="font-size: 24px; color: #5EADB8;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 600; color: var(--text-primary); margin-bottom: 12px;">VS Code Shortcuts</h3>
+                    <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">Essential keyboard shortcuts and extensions that will make you a VS Code power user.</p>
+                    <div style="display: flex; align-items: center; gap: 8px; color: var(--text-tertiary); font-size: 13px;">
+                        <i class="far fa-clock"></i>
+                        <span>4 min read</span>
+                    </div>
+                </div>
+
+                <!-- Trick Card 3 -->
+                <div class="trick-card" style="background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 8px; padding: 24px; transition: all 0.2s ease;">
+                    <div style="width: 48px; height: 48px; background: #F0F8F0; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <i class="fas fa-code" style="font-size: 24px; color: #7FA070;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 600; color: var(--text-primary); margin-bottom: 12px;">Array Methods Cheat Sheet</h3>
+                    <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">Quick reference for map, filter, reduce, and other essential JavaScript array methods with examples.</p>
+                    <div style="display: flex; align-items: center; gap: 8px; color: var(--text-tertiary); font-size: 13px;">
+                        <i class="far fa-clock"></i>
+                        <span>5 min read</span>
+                    </div>
+                </div>
+
+                <!-- Trick Card 4 -->
+                <div class="trick-card" style="background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 8px; padding: 24px; transition: all 0.2s ease;">
+                    <div style="width: 48px; height: 48px; background: #FFF0ED; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <i class="fas fa-magic" style="font-size: 24px; color: #E8734F;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 600; color: var(--text-primary); margin-bottom: 12px;">CSS Flexbox Tricks</h3>
+                    <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">Learn powerful Flexbox techniques to create responsive layouts with minimal code.</p>
+                    <div style="display: flex; align-items: center; gap: 8px; color: var(--text-tertiary); font-size: 13px;">
+                        <i class="far fa-clock"></i>
+                        <span>4 min read</span>
+                    </div>
+                </div>
+
+                <!-- Trick Card 5 -->
+                <div class="trick-card" style="background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 8px; padding: 24px; transition: all 0.2s ease;">
+                    <div style="width: 48px; height: 48px; background: #EDF4FF; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <i class="fas fa-terminal" style="font-size: 24px; color: #6B8AB8;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 600; color: var(--text-primary); margin-bottom: 12px;">Git Commands You'll Use Daily</h3>
+                    <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">Master the most useful Git commands for everyday development workflows and team collaboration.</p>
+                    <div style="display: flex; align-items: center; gap: 8px; color: var(--text-tertiary); font-size: 13px;">
+                        <i class="far fa-clock"></i>
+                        <span>6 min read</span>
+                    </div>
+                </div>
+
+                <!-- Trick Card 6 -->
+                <div class="trick-card" style="background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 8px; padding: 24px; transition: all 0.2s ease;">
+                    <div style="width: 48px; height: 48px; background: #F9F0FF; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+                        <i class="fas fa-paint-brush" style="font-size: 24px; color: #9B5DE5;"></i>
+                    </div>
+                    <h3 style="font-size: 20px; font-weight: 600; color: var(--text-primary); margin-bottom: 12px;">Chrome DevTools Pro Tips</h3>
+                    <p style="font-size: 15px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">Advanced DevTools features that will transform how you debug and optimize web applications.</p>
+                    <div style="display: flex; align-items: center; gap: 8px; color: var(--text-tertiary); font-size: 13px;">
+                        <i class="far fa-clock"></i>
+                        <span>5 min read</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" style="background: var(--bg-secondary); padding: 80px 0;">
+            <div class="section-header">
+                <h2 class="section-title">Latest from Our Blog</h2>
+                <p class="section-subtitle">In-depth articles, tutorials, and insights from our team of developers and tech enthusiasts.</p>
+            </div>
+            <div style="max-width: 1200px; margin: 0 auto; display: grid; gap: 32px;">
+                <!-- Blog Post 1 -->
+                <article style="background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 8px; padding: 32px; display: grid; grid-template-columns: 1fr 200px; gap: 32px; align-items: center;">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+                            <div style="width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #8b5cf6); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 12px;">AR</div>
+                            <span style="color: var(--text-secondary); font-size: 14px;">AR Tech · Dec 11, 2024</span>
+                        </div>
+                        <h3 style="font-size: 24px; font-weight: 700; color: var(--text-primary); margin-bottom: 12px;">The Future of Web Development: Trends to Watch in 2025</h3>
+                        <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">Explore emerging technologies, frameworks, and methodologies that will shape the future of web development including WebAssembly, AI integration, and edge computing.</p>
+                        <div style="display: flex; align-items: center; gap: 16px;">
+                            <span style="display: inline-block; padding: 4px 12px; background: var(--bg-secondary); color: var(--text-secondary); font-size: 13px; border-radius: 12px;">Web Development</span>
+                            <span style="color: var(--text-tertiary); font-size: 14px;"><i class="far fa-clock"></i> 15 min read</span>
+                        </div>
+                    </div>
+                    <div style="width: 200px; height: 140px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 8px;"></div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article style="background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 8px; padding: 32px; display: grid; grid-template-columns: 1fr 200px; gap: 32px; align-items: center;">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+                            <div style="width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, #ec4899, #f472b6); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 12px;">TB</div>
+                            <span style="color: var(--text-secondary); font-size: 14px;">Tech Blog · Dec 10, 2024</span>
+                        </div>
+                        <h3 style="font-size: 24px; font-weight: 700; color: var(--text-primary); margin-bottom: 12px;">Building Scalable Applications with Microservices Architecture</h3>
+                        <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">A comprehensive guide to designing and implementing microservices architecture, covering service communication, data management, and deployment strategies.</p>
+                        <div style="display: flex; align-items: center; gap: 16px;">
+                            <span style="display: inline-block; padding: 4px 12px; background: var(--bg-secondary); color: var(--text-secondary); font-size: 13px; border-radius: 12px;">Architecture</span>
+                            <span style="color: var(--text-tertiary); font-size: 14px;"><i class="far fa-clock"></i> 18 min read</span>
+                        </div>
+                    </div>
+                    <div style="width: 200px; height: 140px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 8px;"></div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article style="background: var(--bg-primary); border: 1px solid var(--border-light); border-radius: 8px; padding: 32px; display: grid; grid-template-columns: 1fr 200px; gap: 32px; align-items: center;">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+                            <div style="width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, #10b981, #34d399); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 12px;">AR</div>
+                            <span style="color: var(--text-secondary); font-size: 14px;">AR Tech · Dec 9, 2024</span>
+                        </div>
+                        <h3 style="font-size: 24px; font-weight: 700; color: var(--text-primary); margin-bottom: 12px;">Mastering Asynchronous JavaScript: Promises, Async/Await, and Beyond</h3>
+                        <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">Deep dive into JavaScript's asynchronous patterns, error handling, and performance optimization techniques for modern web applications.</p>
+                        <div style="display: flex; align-items: center; gap: 16px;">
+                            <span style="display: inline-block; padding: 4px 12px; background: var(--bg-secondary); color: var(--text-secondary); font-size: 13px; border-radius: 12px;">JavaScript</span>
+                            <span style="color: var(--text-tertiary); font-size: 14px;"><i class="far fa-clock"></i> 12 min read</span>
+                        </div>
+                    </div>
+                    <div style="width: 200px; height: 140px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 8px;"></div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#technologies">Technologies</a></li>
+                <li><a href="#tricks">Tricks & Tips</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="pages/admin.html">Admin</a></li>
+            </ul>
+            <div class="footer-copyright">
+                © 2024 Tech Blog. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
